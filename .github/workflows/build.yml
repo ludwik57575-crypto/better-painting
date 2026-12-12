@@ -17,5 +17,5 @@ jobs:
         working-directory: better-painting
       - uses: actions/upload-artifact@v4
         with:
-          name: better-painting
+          name: better-client
           path: better-painting/build/libs/*.jar
